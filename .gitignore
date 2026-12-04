@@ -9,3 +9,4 @@ node_modules/
 tools/fps_spark.mjs
 tools/probe_spark*.mjs
 tools/probe_webgpu_*.mjs
+tools/smoke_spark.mjs
